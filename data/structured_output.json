@@ -1,0 +1,712 @@
+[
+  {
+    "conversation_id": "conv_01",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 5,
+    "user_issues": [
+      {
+        "summary": "蓝牙耳机左耳无声，申请退款",
+        "category": "退款退货问题",
+        "is_resolved": true,
+        "resolution": "发起退款申请，1-3个工作日退回原支付方式"
+      }
+    ],
+    "primary_category": "退款退货问题",
+    "resolution_summary": "客服确认商品在7天质保期内，已为用户发起退款申请，预计1-3个工作日到账",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "positive",
+    "sentiment_start": "neutral",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_02",
+    "channel": "在线",
+    "agent": "小李",
+    "turn_count": 5,
+    "user_issues": [
+      {
+        "summary": "快递显示签收但未收到",
+        "category": "物流配送问题",
+        "is_resolved": false,
+        "resolution": null
+      }
+    ],
+    "primary_category": "物流配送问题",
+    "resolution_summary": "客服承诺联系快递公司核实，24小时内回复，暂未解决",
+    "is_resolved": false,
+    "resolution_type": "unresolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": true,
+    "follow_up_detail": "客服承诺24小时内联系快递公司核实并回复用户，需跟进处理结果"
+  },
+  {
+    "conversation_id": "conv_03",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "50元优惠券无法使用",
+        "category": "优惠券促销问题",
+        "is_resolved": true,
+        "resolution": "告知使用条件为满200元且限服装类，用户购物车差12元，建议加购服装类商品"
+      }
+    ],
+    "primary_category": "优惠券促销问题",
+    "resolution_summary": "告知优惠券使用条件，用户理解并计划加购商品使用",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_04",
+    "channel": "电话",
+    "agent": "小张",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "账号异地登录核实",
+        "category": "账号安全问题",
+        "is_resolved": true,
+        "resolution": "核实登录记录，建议修改密码并开启二次验证"
+      }
+    ],
+    "primary_category": "账号安全问题",
+    "resolution_summary": "核实了异地登录记录，用户同意修改密码并开启二次验证",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "negative",
+    "sentiment_start": "negative",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": true,
+    "follow_up_detail": "用户修改密码后如有异常登录提醒需再次联系"
+  },
+  {
+    "conversation_id": "conv_05",
+    "channel": "在线",
+    "agent": "小李",
+    "turn_count": 5,
+    "user_issues": [
+      {
+        "summary": "手机壳收到是碎的",
+        "category": "商品质量问题",
+        "is_resolved": true,
+        "resolution": "免费补发新手机壳，赠送20元优惠券"
+      },
+      {
+        "summary": "客服长时间无人回复",
+        "category": "投诉建议",
+        "is_resolved": true,
+        "resolution": "客服道歉并主动提供补偿方案"
+      }
+    ],
+    "primary_category": "商品质量问题",
+    "resolution_summary": "客服道歉并主动为商品质量问题提供补发和优惠券补偿，用户接受",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "negative",
+    "sentiment_start": "negative",
+    "sentiment_end": "neutral",
+    "has_complaint": true,
+    "has_escalation": false,
+    "compensation_offered": "免费补发新手机壳 + 20元优惠券",
+    "requires_follow_up": false,
+    "follow_up_detail": "null"
+  },
+  {
+    "conversation_id": "conv_06",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "退货申请审核",
+        "category": "退款退货问题",
+        "is_resolved": true,
+        "resolution": "退货申请已审核通过，告知用户按地址寄回"
+      },
+      {
+        "summary": "查询快递配送状态",
+        "category": "物流配送问题",
+        "is_resolved": true,
+        "resolution": "告知快递正在配送中，预计今天下午送达"
+      }
+    ],
+    "primary_category": "退款退货问题",
+    "resolution_summary": "退货申请已审核通过，快递配送信息已告知用户",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_07",
+    "channel": "在线",
+    "agent": "小张",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "部分退货（只退蓝色杯子）",
+        "category": "退款退货问题",
+        "is_resolved": true,
+        "resolution": "已为蓝色杯子单独发起退货申请，碗不受影响，款项1-3个工作日退回"
+      }
+    ],
+    "primary_category": "退款退货问题",
+    "resolution_summary": "已为蓝色杯子单独发起退货申请，碗保留，款项1-3个工作日退回",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_08",
+    "channel": "在线",
+    "agent": "小李",
+    "turn_count": 3,
+    "user_issues": [
+      {
+        "summary": "充电宝能否带上飞机",
+        "category": "商品咨询",
+        "is_resolved": true,
+        "resolution": "告知该充电宝符合民航规定，可随身携带上飞机"
+      }
+    ],
+    "primary_category": "商品咨询",
+    "resolution_summary": "客服确认该充电宝额定容量74Wh，符合民航规定可随身携带上飞机，用户满意结束",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "positive",
+    "sentiment_start": "neutral",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_09",
+    "channel": "电话",
+    "agent": "小王",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "退货运费谁承担",
+        "category": "退款退货问题",
+        "is_resolved": true,
+        "resolution": "告知质量问题退货运费由商家承担，运费原路退回"
+      },
+      {
+        "summary": "投诉智能客服体验差",
+        "category": "投诉建议",
+        "is_resolved": true,
+        "resolution": "客服致歉并直接人工处理问题"
+      }
+    ],
+    "primary_category": "退款退货问题",
+    "resolution_summary": "用户投诉智能客服体验差，人工客服小王致歉后直接解答了退货运费问题，确认是质量问题，运费由商家承担",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "mixed",
+    "sentiment_start": "negative",
+    "sentiment_end": "positive",
+    "has_complaint": true,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_10",
+    "channel": "在线",
+    "agent": "小张",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "无明确诉求",
+        "category": "无明确诉求",
+        "is_resolved": false,
+        "resolution": null
+      }
+    ],
+    "primary_category": "无明确诉求",
+    "resolution_summary": null,
+    "is_resolved": false,
+    "resolution_type": "no_action_needed",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_11",
+    "channel": "在线",
+    "agent": "小李",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "退款未到账查询",
+        "category": "退款退货问题",
+        "is_resolved": true,
+        "resolution": "已告知退款已处理，银行处理中预计1-2个工作日到账"
+      }
+    ],
+    "primary_category": "退款退货问题",
+    "resolution_summary": "已查询退款进度，告知用户退款已处理，银行处理中预计1-2个工作日到账",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "negative",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": true,
+    "follow_up_detail": "如超过1-2个工作日未到账，用户需再次联系客服跟进"
+  },
+  {
+    "conversation_id": "conv_12",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 5,
+    "user_issues": [
+      {
+        "summary": "咨询手机对比推荐",
+        "category": "商品咨询",
+        "is_resolved": false,
+        "resolution": null
+      }
+    ],
+    "primary_category": "商品咨询",
+    "resolution_summary": null,
+    "is_resolved": false,
+    "resolution_type": "unresolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_13",
+    "channel": "电话",
+    "agent": "小张",
+    "turn_count": 8,
+    "user_issues": [
+      {
+        "summary": "扫地机器人不工作",
+        "category": "商品质量问题",
+        "is_resolved": true,
+        "resolution": "安排换新，用户寄回旧机，收到后48小时内发出新机，退货运费由商家承担"
+      },
+      {
+        "summary": "怀疑卖假货",
+        "category": "投诉建议",
+        "is_resolved": true,
+        "resolution": "解释质保政策并提供换新方案"
+      }
+    ],
+    "primary_category": "商品质量问题",
+    "resolution_summary": "用户同意换新方案，已安排换新并发送退货地址短信",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "positive",
+    "sentiment_start": "negative",
+    "sentiment_end": "positive",
+    "has_complaint": true,
+    "has_escalation": false,
+    "compensation_offered": "退货运费由商家承担",
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_14",
+    "channel": "在线",
+    "agent": "小李",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "修改配送地址",
+        "category": "订单取消修改",
+        "is_resolved": true,
+        "resolution": "客服提交了改址申请，新地址为朝阳区建国路88号远洋国际12层"
+      }
+    ],
+    "primary_category": "订单取消修改",
+    "resolution_summary": "客服已为用户提交改址申请，配送可能延迟1-2天",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_15",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "退货流程复杂难操作",
+        "category": "投诉建议",
+        "is_resolved": true,
+        "resolution": "指导用户上传照片格式问题，退货申请已提交成功"
+      },
+      {
+        "summary": "上传照片格式不对",
+        "category": "退款退货问题",
+        "is_resolved": true,
+        "resolution": "告知照片格式要求（JPG/PNG，不超过5MB），用户成功上传"
+      }
+    ],
+    "primary_category": "投诉建议",
+    "resolution_summary": "客服指导用户解决照片格式问题，退货申请已成功提交",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "mixed",
+    "sentiment_start": "negative",
+    "sentiment_end": "positive",
+    "has_complaint": true,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_16",
+    "channel": "在线",
+    "agent": "小张",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "退款申请一周未到账",
+        "category": "退款退货问题",
+        "is_resolved": false,
+        "resolution": null
+      },
+      {
+        "summary": "要求转人工客服",
+        "category": "投诉建议",
+        "is_resolved": true,
+        "resolution": "已转接人工客服小李处理"
+      }
+    ],
+    "primary_category": "退款退货问题",
+    "resolution_summary": "已转接人工客服小李继续处理退款问题",
+    "is_resolved": false,
+    "resolution_type": "escalated",
+    "user_sentiment": "negative",
+    "sentiment_start": "negative",
+    "sentiment_end": "negative",
+    "has_complaint": true,
+    "has_escalation": true,
+    "compensation_offered": null,
+    "requires_follow_up": true,
+    "follow_up_detail": "退款问题已转接人工客服小李跟进处理，需确认退款进度"
+  },
+  {
+    "conversation_id": "conv_17",
+    "channel": "电话",
+    "agent": "小李",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "黑色真皮双肩包补货时间",
+        "category": "补货查询",
+        "is_resolved": true,
+        "resolution": "告知下周三补货，到货后短信通知用户"
+      }
+    ],
+    "primary_category": "补货查询",
+    "resolution_summary": "告知下周三补货，并安排到货短信通知",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": true,
+    "follow_up_detail": "下周三到货后短信通知用户"
+  },
+  {
+    "conversation_id": "conv_18",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 7,
+    "user_issues": [
+      {
+        "summary": "两件衣服换尺码",
+        "category": "尺码换货",
+        "is_resolved": true,
+        "resolution": "发起换货申请，用户自行寄回，运费自理"
+      },
+      {
+        "summary": "询问换货运费",
+        "category": "尺码换货",
+        "is_resolved": true,
+        "resolution": "告知尺码换货运费由用户承担"
+      }
+    ],
+    "primary_category": "尺码换货",
+    "resolution_summary": "已为用户发起两件衣服的换货申请，告知需自行承担运费寄回原商品",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_19",
+    "channel": "在线",
+    "agent": "小张",
+    "turn_count": 5,
+    "user_issues": [
+      {
+        "summary": "取消未发货订单",
+        "category": "订单取消修改",
+        "is_resolved": true,
+        "resolution": "已帮用户取消订单，款项1-3个工作日退回"
+      }
+    ],
+    "primary_category": "订单取消修改",
+    "resolution_summary": "已成功取消订单，款项将退回原支付方式",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "positive",
+    "sentiment_start": "neutral",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_20",
+    "channel": "电话",
+    "agent": "小李",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "商品连续两次收到坏的",
+        "category": "商品质量问题",
+        "is_resolved": true,
+        "resolution": "发起退款申请，承担退货运费，并申请50元优惠券补偿"
+      },
+      {
+        "summary": "对品控提出质疑和投诉",
+        "category": "投诉建议",
+        "is_resolved": true,
+        "resolution": "记录问题并反馈品控部门跟进处理"
+      }
+    ],
+    "primary_category": "商品质量问题",
+    "resolution_summary": "同意退货退款，承担运费，额外补偿50元优惠券，并反馈品控部门",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "mixed",
+    "sentiment_start": "negative",
+    "sentiment_end": "neutral",
+    "has_complaint": true,
+    "has_escalation": false,
+    "compensation_offered": "50元无门槛优惠券，承担退货运费",
+    "requires_follow_up": true,
+    "follow_up_detail": "品控部门需跟进处理商品质量问题，防止再次出现类似情况"
+  },
+  {
+    "conversation_id": "conv_21",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 6,
+    "user_issues": [
+      {
+        "summary": "查询面膜成分",
+        "category": "商品咨询",
+        "is_resolved": true,
+        "resolution": "提供了成分表，说明不含酒精香精色素"
+      },
+      {
+        "summary": "咨询烟酰胺浓度及过敏问题",
+        "category": "商品咨询",
+        "is_resolved": true,
+        "resolution": "告知浓度约2%，建议小面积试用或推荐替代产品"
+      }
+    ],
+    "primary_category": "商品咨询",
+    "resolution_summary": "提供了面膜成分和烟酰胺浓度信息，并推荐了替代产品",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_22",
+    "channel": "在线",
+    "agent": "小张",
+    "turn_count": 5,
+    "user_issues": [
+      {
+        "summary": "快递放错柜无法取出",
+        "category": "物流配送问题",
+        "is_resolved": true,
+        "resolution": "联系快递公司重新派送到附近快递柜或送货上门"
+      }
+    ],
+    "primary_category": "物流配送问题",
+    "resolution_summary": "客服联系快递公司重新派送，用户同意送货上门方案",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "negative",
+    "sentiment_end": "positive",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_23",
+    "channel": "电话",
+    "agent": "小李",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "建议增加实物视频功能",
+        "category": "投诉建议",
+        "is_resolved": false,
+        "resolution": null
+      },
+      {
+        "summary": "商品色差问题反馈",
+        "category": "商品质量问题",
+        "is_resolved": false,
+        "resolution": null
+      }
+    ],
+    "primary_category": "投诉建议",
+    "resolution_summary": "null",
+    "is_resolved": false,
+    "resolution_type": "unresolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": "null",
+    "requires_follow_up": false,
+    "follow_up_detail": "null"
+  },
+  {
+    "conversation_id": "conv_24",
+    "channel": "在线",
+    "agent": "小王",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "询问蓝牙耳机是否有黑色",
+        "category": "商品咨询",
+        "is_resolved": true,
+        "resolution": "告知有黑色和白色可选，库存充足"
+      }
+    ],
+    "primary_category": "商品咨询",
+    "resolution_summary": "告知用户蓝牙耳机有黑色和白色可选，库存充足",
+    "is_resolved": true,
+    "resolution_type": "resolved",
+    "user_sentiment": "neutral",
+    "sentiment_start": "neutral",
+    "sentiment_end": "neutral",
+    "has_complaint": false,
+    "has_escalation": false,
+    "compensation_offered": null,
+    "requires_follow_up": false,
+    "follow_up_detail": null
+  },
+  {
+    "conversation_id": "conv_25",
+    "channel": "在线",
+    "agent": "小张",
+    "turn_count": 4,
+    "user_issues": [
+      {
+        "summary": "催促客服加快响应",
+        "category": "投诉建议",
+        "is_resolved": false,
+        "resolution": null
+      }
+    ],
+    "primary_category": "投诉建议",
+    "resolution_summary": "null",
+    "is_resolved": false,
+    "resolution_type": "unresolved",
+    "user_sentiment": "negative",
+    "sentiment_start": "negative",
+    "sentiment_end": "negative",
+    "has_complaint": true,
+    "has_escalation": false,
+    "compensation_offered": "null",
+    "requires_follow_up": false,
+    "follow_up_detail": "null"
+  }
+]
